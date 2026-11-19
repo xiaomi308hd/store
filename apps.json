@@ -121,6 +121,11 @@
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/hieugaphimTV.apk"
       },
       {
+        "name": "CôBe Phim",
+         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/phimcobe.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/phimcobe.apk"
+      },
+      {
         "name": "Rạp Phim",
          "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/rapphim.png",
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/rapphim.apk"
@@ -154,11 +159,6 @@
         "name": "VXM Karaoke",
         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/vxm-karaoke.png",
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/karaoke.apk"
-      },
-      {
-        "name": "Net Karaoke",
-        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/netkaraoke.png",
-        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/net-karaoke.apk"
       },
       {
         "name": "Tiktok AndroidTV",
