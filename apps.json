@@ -60,14 +60,14 @@
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/mitv.apk"
       },
       {
-        "name": "MiHDTV Google TV",
-        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/miggtv.png",
-        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/miggtv.apk"
-      },
-      {
         "name": "VietMi TV",
         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/vietmitv.png",
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/vietmitv.apk"
+      },
+      {
+        "name": "Luxubu TV",
+        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/luxubu.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/luxubu.apk"
       },
       {
         "name": "XemTV",
@@ -82,7 +82,7 @@
       {
         "name": "VTV Go",
         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/VTVgo.png",
-        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/VTVgoTV.apk"
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/vtvgo.apk"
       },
       {
         "name": "VTV Prime",
@@ -139,6 +139,16 @@
         "name": "Film 4K",
         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/film4k.png",
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/Film4k.apk"
+      },
+      {
+        "name": "VXM Cinema",
+         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/vxmcinema.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/vxmcinema.apk"
+      },
+      {
+        "name": "HH3D Phim",
+         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/hh3d.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/hh3d.apk"
       },
       {
         "name": "NVC Phim",
