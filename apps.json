@@ -146,9 +146,9 @@
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/vxmcinema.apk"
       },
       {
-        "name": "HH3D Phim",
-         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/hh3d.png",
-        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/hh3d.apk"
+        "name": "HHPandaTV",
+         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/HHPandaTV.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/HHPandaTV.apk"
       },
       {
         "name": "NVC Phim",
@@ -254,11 +254,6 @@
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/micleaner.apk"
       },
       {
-        "name": "Projectivy Launcher",
-        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/projectivy.png",
-        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/project.apk"
-      },
-      {
         "name": "Mix Plorer",
         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/mix.png",
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/mix.apk"
@@ -291,7 +286,7 @@
     "apps": [
       {
         "name": "YouTube TV Adr5-6 ",
-          "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/Youtube.png",
+        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/Youtube.png",
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/youtube-adr5-6.apk"
       },
        {
@@ -303,6 +298,22 @@
         "name": "M3U|IPTV - Android 5 & 6",
         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/M3u.png",
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/m3u.apk"
+      }
+    ]
+  },
+
+  {
+     "category": "Giao diện cho Google TV",
+     "apps": [
+      {
+        "name": "Projectivy Launcher",
+        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/projectivy.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/project.apk"
+      },
+      {
+        "name": "tvOs Launcher",
+        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/tvOs.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/tvOS.apk"
       }
     ]
   }
