@@ -105,6 +105,11 @@
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/fptplay.apk"
       },
       {
+        "name": "SCTV Online",
+        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/sctv.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/sctv.apk"
+      },
+      {
         "name": "Super OK",
         "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/superok.png",
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/SuperOKv1.9.apk"
@@ -311,9 +316,9 @@
         "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/project.apk"
       },
       {
-        "name": "tvOs Launcher",
-        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/tvOs.png",
-        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/tvOS.apk"
+        "name": "Liquid Launcher",
+        "thumbnail": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/liquid.png",
+        "file": "https://github.com/xiaomi308hd/apps/raw/refs/heads/main/liquidlauncher.apk"
       }
     ]
   }
